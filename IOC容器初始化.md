@@ -63,7 +63,7 @@ ApplicationContext applicationContext = new FileSystemXmlApplicationContext(XMLP
 		return beanFactory;
 	}
 ```
-`refreshBeanFactory`,进行bean工厂的刷新，销魂旧的，重新创建，同时，对bean的xml文件进行加载。
+`refreshBeanFactory`,进行bean工厂的刷新，销毁旧的，重新创建，同时，对bean的xml文件进行加载。
 
 ```
 	protected final void refreshBeanFactory() throws BeansException {
